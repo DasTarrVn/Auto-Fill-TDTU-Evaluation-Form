@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <style>
     body {
-      width: 240px;
+      width: 260px;
       padding: 10px;
       font-family: Arial, sans-serif;
       text-align: center;
@@ -27,13 +27,34 @@
     }
 
     select,
+    textarea,
     button {
       width: 100%;
       padding: 8px;
-      margin-top: 10px;
-      cursor: pointer;
+      margin-top: 8px;
       border-radius: 4px;
       box-sizing: border-box;
+    }
+
+    select,
+    button {
+      cursor: pointer;
+    }
+
+    textarea {
+      border: 1px solid #ccc;
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      resize: vertical;
+    }
+
+    .field-label {
+      display: block;
+      text-align: left;
+      margin-top: 10px;
+      font-size: 12px;
+      font-weight: bold;
+      color: #444;
     }
 
     .main-btn {
@@ -71,14 +92,18 @@
     <h4 style="margin: 0; font-size: 14px;">DasTarrVn 💕</h4>
   </div>
 
+  <label for="level" class="field-label">Evaluation level:</label>
   <select id="level">
-    <option value="rd5">Level 6 (Totally agree - Max)</option>
-    <option value="rd4">Level 5 (Agree)</option>
-    <option value="rd3">Level 4 (Slightly agree)</option>
-    <option value="rd2">Level 3 (Slightly disagree)</option>
-    <option value="rd1">Level 2 (Disagree)</option>
-    <option value="rd0">Level 1 (Totally disagree)</option>
+    <option value="rd5">Level 6 (Totally agree - Max) [5/5]</option>
+    <option value="rd4">Level 5 (Agree) [4/5]</option>
+    <option value="rd3">Level 4 (Slightly agree) [3/5]</option>
+    <option value="rd2">Level 3 (Slightly disagree) [3/5]</option>
+    <option value="rd1">Level 2 (Disagree) [2/5]</option>
+    <option value="rd0">Level 1 (Totally disagree) [1/5]</option>
   </select>
+
+  <label for="customText" class="field-label">Survey text (auto-fill text inputs):</label>
+  <textarea id="customText" rows="2" placeholder="Text/number to auto-fill (e.g. 5, Không có ý kiến)..."></textarea>
 
   <div class="checkbox-container">
     <input type="checkbox" id="autoSubmit">

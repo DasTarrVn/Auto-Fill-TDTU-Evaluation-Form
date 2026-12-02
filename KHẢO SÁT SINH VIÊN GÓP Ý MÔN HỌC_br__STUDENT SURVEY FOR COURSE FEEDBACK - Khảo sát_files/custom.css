@@ -1,0 +1,34 @@
+.to_class {
+    border: 2px solid #4dd2ff;
+    padding: 3px;
+    border-radius: 10px 10px;
+    float: left;
+    margin: 5px;
+    background-color: #ffffff;
+}
+
+.my-custom-scrollbar {
+    position: relative;
+    overflow: auto;
+}
+
+.table-wrapper-scroll-y {
+    display: block;
+}
+
+.width200 {
+    width: 200px !important;
+}
+
+.width300 {
+    width: 300px !important;
+}
+
+.align-middle{
+    vertical-align: middle !important;
+}
+
+.blue-thead {
+    background-color: #0061AD !important;
+    color: white;
+}

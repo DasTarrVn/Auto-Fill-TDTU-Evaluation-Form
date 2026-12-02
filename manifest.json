@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Auto Fill TDTU Evaluation Form",
-  "version": "1.4",
-  "description": "An extension to select an evaluation level and automatically fill out the lecturer evaluation form.",
+  "version": "1.5",
+  "description": "An extension to select an evaluation level, enter custom survey text, and automatically fill out TDTU evaluation and course feedback forms.",
   "permissions": [
     "activeTab",
     "scripting"
